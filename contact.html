@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom | Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Bloom <span>✦</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <!-- Decorative flowers -->
+    <svg style="position: fixed; top: 150px; left: 30px; width: 110px; height: 110px; opacity: 0.13; z-index: 0; pointer-events: none;" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="8" fill="#E75480"/>
+      <circle cx="50" cy="22" r="12" fill="#FFD700"/>
+      <circle cx="78" cy="50" r="12" fill="#FFD700"/>
+      <circle cx="50" cy="78" r="12" fill="#FFD700"/>
+      <circle cx="22" cy="50" r="12" fill="#FFD700"/>
+      <circle cx="71" cy="29" r="9" fill="#FF6B6B"/>
+      <circle cx="71" cy="71" r="9" fill="#FF6B6B"/>
+      <circle cx="29" cy="29" r="9" fill="#FF6B6B"/>
+      <circle cx="29" cy="71" r="9" fill="#FF6B6B"/>
+    </svg>
+
+    <section class="hero">
+      <h1>Let's craft your floral narrative</h1>
+      <p>Reach out to discuss weddings, galas, or any function.</p>
+    </section>
+
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <h3>Bloom Atelier</h3>
+        <p>📍  Pioneermall, Kampala road, Ug</p>
+        <p>📞 +256 788 509 509</p>
+        <p>✉️ hello@bloom.studio</p>
+      </div>
+      <div class="contact-form">
+        <h3>Send us a note</h3>
+        <form id="bloomContactForm">
+          <div class="form-group">
+            <input type="text" id="fullName" placeholder="Full name *">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="emailAddress" placeholder="Email address *">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="messageContent" rows="3" placeholder="Tell us about your function..."></textarea>
+            <span class="error-msg" id="msgError"></span>
+          </div>
+          <button type="submit">Send floral request</button>
+          <div id="formFeedback" style="display: none; margin-top: 1rem;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Bloom — Let the seasons speak through petals.</p>
+  </div>
+</footer>
+
+<script src="Bloom.js"></script>
+</body>
+</html>
